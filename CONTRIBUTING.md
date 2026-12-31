@@ -36,8 +36,14 @@ a chance of keeping on top of things.
 The Dokku maintainers take security seriously. If you discover a security
 issue, please bring it to their attention right away!
 
-Please **DO NOT** file a public issue, instead send your report privately to
-[dokku@josediazgonzalez.com](mailto:dokku@josediazgonzalez.com),
+Please **DO NOT** file a public issue or send an email. Instead, report it privately by
+opening a GitHub security advisory from the **Security** tab of the affected repository.
+
+Each report should cover a single security issue. If you have found several issues,
+please open a separate advisory for each one.
+
+Reports should use the format described in the
+[security policy](https://github.com/dokku/.github/blob/master/SECURITY.md#reporting-a-vulnerability).
 
 Security reports are greatly appreciated and we will publicly thank you for it.
 
